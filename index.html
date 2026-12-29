@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pedro Henrique | Desenvolvedor Web</title>
+  <meta name="description" content="Portfólio de Pedro Henrique de Araújo Lima, desenvolvedor web. Projetos: Bia Santos ponto a ponto e Doce Maná.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <!-- Prévia ao compartilhar o link (LinkedIn, WhatsApp etc.) -->
+  <!-- EDITE: depois de publicar, troque "img/previa.jpg" pelo endereço completo, ex.: https://seusite.netlify.app/img/previa.jpg -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Pedro Henrique | Desenvolvedor Web">
+  <meta property="og:description" content="Sites feitos do zero para pequenos negócios. Veja os projetos Bia Santos ponto a ponto e Doce Maná.">
+  <meta property="og:image" content="img/previa.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ NAVEGAÇÃO ============ -->
+  <header class="nav" id="nav">
+    <div class="container">
+      <a href="#inicio" class="logo" aria-label="Início">
+        <span class="logo-marca" aria-hidden="true">P</span>
+        <span>Pedro Henrique<span class="logo-resto"> de Araújo Lima</span></span>
+      </a>
+      <nav aria-label="Seções">
+        <ul>
+          <li><a href="#projetos">Projetos</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+      <a href="#contato" class="botao botao-contorno">Fale comigo</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio">
+      <div class="hero-grade" aria-hidden="true"></div>
+      <div class="hero-luz" id="luz" aria-hidden="true"></div>
+
+      <div class="container">
+        <span class="status surge">Disponível para novos projetos</span>
+
+        <h1 class="surge">
+          <span class="linha">Eu crio sites</span>
+          <span class="linha contorno">que as pessoas</span>
+          <span class="linha">lembram.</span>
+        </h1>
+
+        <div class="hero-rodape surge">
+          <p>
+            Sou <strong>Pedro</strong>, desenvolvedor web. Transformo ideias em
+            <span class="sr-only">sites rápidos, experiências bonitas e negócios online.</span>
+            <span class="digitando-linha" aria-hidden="true"><span class="digitando" id="digitando">sites rápidos.</span></span>
+          </p>
+          <div class="hero-acoes">
+            <a href="#projetos" class="botao botao-roxo">Ver meus projetos</a>
+            <a href="#contato" class="botao botao-contorno">Entrar em contato</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAIXA DE TECNOLOGIAS ============ -->
+    <div class="faixa" aria-hidden="true">
+      <div class="faixa-trilho">
+        <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Design responsivo</span><span>Git</span><span>UI/UX</span>
+        <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Design responsivo</span><span>Git</span><span>UI/UX</span>
+      </div>
+    </div>
+
+    <!-- ============ PROJETOS ============ -->
+    <section class="secao" id="projetos">
+      <div class="container">
+        <div class="titulo-secao">
+          <h2>Projetos em destaque</h2>
+          <p>Dois sites feitos do zero, do primeiro rascunho ao ar, pensados para pessoas reais usarem.</p>
+        </div>
+
+        <!-- Projeto: Bia Santos ponto a ponto -->
+        <article class="projeto">
+          <div class="projeto-visual">
+            <div class="navegador">
+              <div class="navegador-barra" aria-hidden="true"><i></i><i></i><i></i><span>biasantospontoaponto.netlify.app</span></div>
+              <div class="tela">
+                <img src="img/bia-santos.jpg" width="1280" height="800" loading="lazy"
+                     alt="Página inicial do site Bia Santos ponto a ponto, com o título Crochê feito à mão e a foto de sousplats de crochê">
+              </div>
+            </div>
+          </div>
+
+          <div class="projeto-info">
+            <span class="projeto-tipo">Loja de crochê feito à mão</span>
+            <h3>Bia Santos<br>ponto a ponto</h3>
+            <p>
+              Uma vitrine online para as peças de crochê da Bia Santos. Quem visita vê
+              tapetes, porta-copos e centros de mesa feitos à mão e faz a encomenda
+              direto pelo WhatsApp.
+            </p>
+            <ul class="destaques">
+              <li>Catálogo com as peças disponíveis</li>
+              <li>Foto, descrição e preço de cada peça</li>
+              <li>Encomenda direta pelo WhatsApp</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">Carrossel de destaques</span>
+              <span class="tag">Janela de detalhe com &lt;dialog&gt;</span>
+              <span class="tag">Link direto para o WhatsApp</span>
+              <span class="tag">Netlify</span>
+            </div>
+            <div class="projeto-links">
+              <a href="https://biasantospontoaponto.netlify.app/" class="botao botao-roxo" target="_blank" rel="noopener">Ver site</a>
+              <a href="https://github.com/SenhorHeaven/Site-de-Flavia" class="botao botao-contorno" target="_blank" rel="noopener">Ver código</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Projeto: Doce Maná -->
+        <article class="projeto">
+          <div class="projeto-visual">
+            <div class="navegador">
+              <div class="navegador-barra" aria-hidden="true"><i></i><i></i><i></i><span>doceemana.netlify.app</span></div>
+              <div class="tela">
+                <img src="img/doce-mana.jpg" width="1280" height="800" loading="lazy"
+                     alt="Página inicial do site Doce Maná, com a foto de um pudim, o lema Doçura que vem do céu e o início do cardápio">
+              </div>
+            </div>
+          </div>
+
+          <div class="projeto-info">
+            <span class="projeto-tipo">Site de pudins artesanais</span>
+            <h3>Doce Maná</h3>
+            <p>
+              Um site para a Doce Maná apresentar seus pudins artesanais, contar sua
+              história e explicar ao cliente, passo a passo, como fazer uma encomenda.
+            </p>
+            <ul class="destaques">
+              <li>Cardápio com os pudins disponíveis</li>
+              <li>Passo a passo de como encomendar</li>
+              <li>Depoimentos de clientes e perguntas frequentes</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">Animações ao rolar a página</span>
+              <span class="tag">Perguntas com &lt;details&gt;</span>
+              <span class="tag">Link direto para o WhatsApp</span>
+              <span class="tag">Netlify</span>
+            </div>
+            <div class="projeto-links">
+              <a href="https://doceemana.netlify.app/" class="botao botao-roxo" target="_blank" rel="noopener">Ver site</a>
+              <a href="https://github.com/SenhorHeaven/doceman-" class="botao botao-contorno" target="_blank" rel="noopener">Ver código</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section> 
+
+    <!-- ============ SOBRE ============ -->
+    <section class="secao sobre" id="sobre">
+      <div class="container">
+        <div class="titulo-secao">
+          <h2>Sobre mim</h2>
+          <p>Começando a carreira com projetos reais e vontade de aprender rápido.</p>
+        </div>
+
+        <div class="sobre-grade">
+          <div class="sobre-texto">
+            <p>Gosto de pegar uma ideia e transformar em algo que <span class="marca-roxa">funciona de verdade</span> na tela de alguém.</p>
+            <p>
+              Me chamo Pedro e tenho 18 anos e estou iniciando minha carreira como desenvolvedor web. Comecei a estudar programação em 2022 e, desde então, venho me dedicando a aprender HTML, CSS e JavaScript.
+            </p>
+            <p>
+              Nesse caminho, criei os sites da Bia Santos ponto a ponto e da Doce Maná, dois
+              pequenos negócios que precisavam mostrar seus produtos e facilitar as encomendas.
+              Com eles, aprendi a organizar as informações de um jeito simples e a cuidar para
+              que tudo funcione bem no celular e no computador.
+            </p>
+            <p>
+              Sou curioso, gosto de resolver problemas e presto atenção nos detalhes. Quando
+              não sei fazer alguma coisa, pesquiso, testo e tento de novo até dar certo.
+            </p>
+            <p>
+              Hoje estou estudando para ir além do front-end e procuro oportunidades
+              para crescer em equipe, seja em estágio, vaga júnior ou freelas.
+            </p>
+          </div>
+
+          <div class="habilidades">
+            <div class="pilhas">
+              <div>
+                <h3>O que eu uso no dia a dia</h3>
+                <div class="pilha-lista">
+                  <span class="forte">HTML</span>
+                  <span class="forte">CSS</span>
+                  <span class="forte">JavaScript</span>
+                  <span>Design responsivo</span>
+                  <span>Git e GitHub</span>
+                  <span>VS Code</span>
+                </div>
+              </div>
+              <div>
+                <h3>O que estou aprendendo</h3>
+                <div class="pilha-lista">
+                  <span>React</span>
+                  <span>Node.js</span>
+                  <span>Figma</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTATO ============ -->
+    <section class="contato" id="contato">
+      <div class="container">
+        <h2>Vamos criar algo juntos?</h2>
+        <p class="convite">
+          Tem um projeto, uma vaga ou só quer trocar uma ideia? Me mande uma mensagem,
+          eu respondo rápido.
+        </p>
+
+        <a href="mailto:memeciciaa@gmail.com?subject=Contato%20pelo%20portf%C3%B3lio" class="email-grande" id="email" data-email="memeciciaa@gmail.com">
+          memeciciaa@gmail.com
+          <span class="copiado" id="copiado" aria-live="polite"></span>
+        </a>
+
+        <div class="redes">
+          <a href="https://github.com/SenhorHeaven" target="_blank" rel="noopener" aria-label="GitHub de Pedro (abre em nova aba)">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.19-3.1-.12-.3-.52-1.47.11-3.06 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.06.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.4-5.26 5.69.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+            GitHub
+          </a>
+          <a href="https://www.linkedin.com/in/pedro-henrique-de-ara%C3%BAjo-lima-96566b374/" target="_blank" rel="noopener" aria-label="LinkedIn de Pedro (abre em nova aba)">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
+            LinkedIn
+          </a>
+          <a href="https://www.instagram.com/_heavenz._/" target="_blank" rel="noopener" aria-label="Instagram de Pedro (abre em nova aba)">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 3.25.15 4.77 1.69 4.92 4.92.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.15 3.23-1.66 4.77-4.92 4.92-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-3.26-.15-4.77-1.7-4.92-4.92C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85C2.38 3.92 3.9 2.38 7.15 2.23 8.42 2.17 8.8 2.16 12 2.16ZM12 0C8.74 0 8.33.01 7.05.07 2.7.27.27 2.69.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.2 4.36 2.62 6.78 6.98 6.98C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c4.35-.2 6.78-2.62 6.98-6.98.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95C23.73 2.7 21.31.27 16.95.07 15.67.01 15.26 0 12 0Zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32ZM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8Zm6.4-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88Z"/></svg>
+            Instagram
+          </a>
+        </div>
+
+        <footer class="rodape">
+          <span>© <span id="ano">2026</span> Pedro Henrique de Araújo Lima. Feito à mão com HTML, CSS e JavaScript.</span>
+          <a href="#inicio">Voltar ao topo</a>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
