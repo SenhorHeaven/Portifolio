@@ -4,6 +4,24 @@ const aoRolar = () => nav.classList.toggle('rolou', window.scrollY > 40);
 window.addEventListener('scroll', aoRolar, { passive: true });
 aoRolar();
 
+// Menu do celular: abre no botão e fecha ao escolher uma seção, tocar fora ou apertar Esc
+const menuBotao = document.getElementById('menu-botao');
+const alternarMenu = (abrir) => {
+  nav.classList.toggle('menu-aberto', abrir);
+  menuBotao.setAttribute('aria-expanded', String(abrir));
+  menuBotao.setAttribute('aria-label', abrir ? 'Fechar menu' : 'Abrir menu');
+};
+menuBotao.addEventListener('click', () => alternarMenu(!nav.classList.contains('menu-aberto')));
+document.addEventListener('click', (e) => {
+  if (!nav.contains(e.target) || e.target.closest('.nav a')) alternarMenu(false);
+});
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && nav.classList.contains('menu-aberto')) {
+    alternarMenu(false);
+    menuBotao.focus();
+  }
+});
+
 const reduzirMovimento = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 // Luz roxa do hero segue o cursor

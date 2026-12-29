@@ -23,6 +23,7 @@ body {
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
 }
+main { overflow-x: clip; } /* a faixa inclinada não alarga a página no celular */
 img { max-width: 100%; display: block; }
 a { color: inherit; }
 ::selection { background: var(--roxo); color: var(--branco); }
@@ -76,6 +77,16 @@ a { color: inherit; }
 }
 .nav ul a:hover { color: var(--branco); }
 .nav .botao { padding: .6rem 1.15rem; font-size: .9rem; white-space: nowrap; }
+
+/* Botão do menu, só aparece em telas menores */
+.menu-botao {
+  display: none; width: 44px; height: 44px; margin-right: -10px;
+  background: none; border: 0; color: var(--branco); cursor: pointer;
+  place-content: center; gap: 7px;
+}
+.menu-botao span { width: 24px; height: 2px; border-radius: 2px; background: currentColor; transition: transform .25s; }
+.menu-botao[aria-expanded="true"] span:first-child { transform: translateY(4.5px) rotate(45deg); }
+.menu-botao[aria-expanded="true"] span:last-child { transform: translateY(-4.5px) rotate(-45deg); }
 
 /* ---------- Botões ---------- */
 .botao {
@@ -352,7 +363,20 @@ a { color: inherit; }
 
 /* ---------- Responsivo ---------- */
 @media (max-width: 900px) {
-  .nav ul { display: none; }
+  .menu-botao { display: grid; }
+  .nav .container { justify-content: flex-start; gap: .8rem; }
+  .nav .logo { margin-right: auto; }
+  .nav.menu-aberto { background: var(--preto); border-bottom-color: var(--linha); }
+  .nav ul {
+    display: none; position: absolute; inset: 100% 0 auto 0;
+    padding: .5rem 1.5rem 1.5rem; background: var(--preto);
+    border-bottom: 1px solid var(--linha);
+  }
+  .nav.menu-aberto ul { display: grid; gap: 0; }
+  .nav ul a {
+    display: block; padding: .9rem 0; color: var(--branco);
+    font-family: var(--display); font-weight: 600; font-size: 1.4rem;
+  }
   .hero-rodape { grid-template-columns: 1fr; }
   .projeto { grid-template-columns: 1fr; gap: 2.5rem; }
   .projeto:nth-of-type(even) .projeto-visual { order: 0; }
@@ -362,6 +386,7 @@ a { color: inherit; }
 }
 @media (max-width: 520px) {
   .logo-resto { display: none; }
+  .nav .botao { display: none; } /* o menu já leva ao contato */
   .logo { font-size: 1.15rem; white-space: nowrap; }
   .hero h1 { font-size: clamp(2.4rem, 12vw, 3.2rem); }
   .projeto-visual { padding: 1.2rem; }
